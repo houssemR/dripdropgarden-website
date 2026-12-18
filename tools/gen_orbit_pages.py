@@ -108,14 +108,14 @@ CARDS = [
     ("📅", "A level every day",
      "The Monthly map has a new level every day. Spin the free daily wheel, keep your streak, take on challenges, fill "
      "a season of rewards and collect badges."),
-    ("🧸", "A Kids land",
-     "Gentle levels for the littlest players, and a guided first level that teaches everyone how to swing."),
+    ("🧭", "Easy to learn",
+     "A guided first level teaches everyone how to swing, and each region of space is a little harder than the last."),
 ]
 
 CHECKS = [
     ("Child-safe ads",
      "The game asks your age once. Younger players only see ads suitable for children, never based on their "
-     "behaviour. There are no ads in the Kids land or in your first levels."),
+     "behaviour, and every ad comes after an \"Ad break\" card, so it is never mistaken for the game."),
     ("No random purchases",
      "Every box in the shop shows the gems, coins and XP inside and the kind of surprise it holds, and the surprise is "
      "always the next item in a fixed order."),
@@ -188,7 +188,7 @@ def home():
     <ol class="regions">
 {regions}
     </ol>
-    <p class="regions-more">Plus the Kids land for little players, and a Monthly map with a new level every day.</p>
+    <p class="regions-more">Plus a Monthly map with a new level every day.</p>
   </div>
 </section>
 
